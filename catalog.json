@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-28",
   "mods": [
     {
       "id": "com.isam.au_assets_swapper",
@@ -11,6 +11,102 @@
       "dependencies": [],
       "incompatibilities": [],
       "game_version": "any"
+    },
+    {
+      "id": "com.alchicdvl.town-of-us-reworked",
+      "name": "TownOfUsReworked",
+      "author": "AlchlcDvl",
+      "category": "Roles & Gameplay",
+      "description": "A reworked Town of Us mod with new roles, modifiers and settings.",
+      "download_url": "https://github.com/AlchlcDvl/TownOfUsReworked/releases/latest/download/Reworked.dll",
+      "dependencies": [],
+      "incompatibilities": [],
+      "game_version": "v0.7.0"
+    },
+    {
+      "id": "com.lekillerdesgames.town-of-us-edited",
+      "name": "Town Of Us Edited",
+      "author": "lekillerdesgames",
+      "category": "Roles & Gameplay",
+      "description": "Community edit of Town of Us with extra roles and settings.",
+      "download_url": "https://github.com/lekillerdesgames/Town-Of-Us-Edited/releases/latest/download/TownOfUsEdited.dll",
+      "dependencies": [],
+      "incompatibilities": [],
+      "game_version": "v1.1.5"
+    },
+    {
+      "id": "com.au-avengers.tou-mira",
+      "name": "Town of Us: Mira",
+      "author": "AU Avengers",
+      "category": "Roles & Gameplay",
+      "description": "Town of Us rebuilt on MiraAPI with roles, modifiers and custom game options. Requires MiraAPI and Reactor.",
+      "download_url": "https://github.com/AU-Avengers/TOU-Mira/releases/latest/download/TownOfUsMira.dll",
+      "dependencies": [
+        "com.all-of-us.mira-api",
+        "com.nuclearpowered.reactor"
+      ],
+      "incompatibilities": [],
+      "game_version": "v1.7.9-beta2"
+    },
+    {
+      "id": "com.apemv.among-us-revamped",
+      "name": "Among Us Revamped",
+      "author": "ApeMV",
+      "category": "Roles & Gameplay",
+      "description": "Host-only mod that adds custom roles, modifiers and game modes without a modded protocol.",
+      "download_url": "https://github.com/ApeMV/AmongUsRevamped/releases/latest/download/AUR.v2.3.0.dll",
+      "dependencies": [],
+      "incompatibilities": [],
+      "game_version": "v2.3.0"
+    },
+    {
+      "id": "com.gatoazul155.ehrcat",
+      "name": "EhrCat",
+      "author": "gatoazul155",
+      "category": "Roles & Gameplay",
+      "description": "Cat-themed add-on for Endless Host Roles.",
+      "download_url": "https://github.com/gatoazul155-tech/EhrCat-AmongUs/releases/latest/download/EhrCat.dll",
+      "dependencies": [
+        "com.gurge44.endless-host-roles"
+      ],
+      "incompatibilities": [],
+      "game_version": "v1; requires EHR"
+    },
+    {
+      "id": "com.nuclearpowered.reactor",
+      "name": "Reactor",
+      "author": "NuclearPowered",
+      "category": "Libraries",
+      "description": "Modding API/library used by many Among Us plugins.",
+      "download_url": "https://github.com/NuclearPowered/Reactor/releases/latest/download/Reactor.dll",
+      "dependencies": [],
+      "incompatibilities": [],
+      "game_version": "any (library)"
+    },
+    {
+      "id": "com.all-of-us.mira-api",
+      "name": "MiraAPI",
+      "author": "All of Us Mods",
+      "category": "Libraries",
+      "description": "Framework/library for modern Among Us role mods.",
+      "download_url": "https://github.com/All-Of-Us-Mods/MiraAPI/releases/latest/download/MiraAPI.dll",
+      "dependencies": [],
+      "incompatibilities": [],
+      "game_version": "any (library)"
+    },
+    {
+      "id": "com.gurge44.endless-host-roles",
+      "name": "Endless Host Roles",
+      "author": "Gurge44",
+      "category": "Roles & Gameplay",
+      "description": "Host-only role mod with 450+ roles, add-ons and custom game modes.",
+      "download_url": "https://github.com/Gurge44/EndlessHostRoles/releases/latest/download/EHR.dll",
+      "dependencies": [
+        "com.nuclearpowered.reactor",
+        "com.all-of-us.mira-api"
+      ],
+      "incompatibilities": [],
+      "game_version": "v8.1.1"
     }
   ]
 }
